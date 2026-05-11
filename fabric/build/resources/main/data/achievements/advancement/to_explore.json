@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:soul_torch",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.to_explore.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.to_explore.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "to_explore_0":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "minecraft:torch"
+                                                                                         ],
+                                                                               "count":  {
+                                                                                             "min":  1,
+                                                                                             "max":  64
+                                                                                         }
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "rewards":  {
+                    "experience":  20
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

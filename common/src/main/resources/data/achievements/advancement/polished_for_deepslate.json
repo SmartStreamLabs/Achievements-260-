@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:polished_deepslate",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.polished_for_deepslate.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.polished_for_deepslate.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "polished_for_deepslate_0":  {
+                                                      "trigger":  "minecraft:inventory_changed",
+                                                      "conditions":  {
+                                                                         "items":  [
+                                                                                       {
+                                                                                           "items":  [
+                                                                                                         "minecraft:polished_deepslate"
+                                                                                                     ],
+                                                                                           "count":  {
+                                                                                                         "min":  1,
+                                                                                                         "max":  64
+                                                                                                     }
+                                                                                       }
+                                                                                   ]
+                                                                     }
+                                                  }
+                 },
+    "rewards":  {
+                    "experience":  5
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

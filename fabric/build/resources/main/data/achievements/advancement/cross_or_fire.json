@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:crossbow",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.cross_or_fire.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.cross_or_fire.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "cross_or_fire_0":  {
+                                             "trigger":  "minecraft:inventory_changed",
+                                             "conditions":  {
+                                                                "items":  [
+                                                                              {
+                                                                                  "items":  [
+                                                                                                "minecraft:crossbow"
+                                                                                            ],
+                                                                                  "count":  {
+                                                                                                "min":  1,
+                                                                                                "max":  1
+                                                                                            }
+                                                                              }
+                                                                          ]
+                                                            }
+                                         }
+                 },
+    "rewards":  {
+                    "experience":  10
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:sand",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.out_the_desert.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.out_the_desert.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "out_the_desert_0":  {
+                                              "trigger":  "minecraft:inventory_changed",
+                                              "conditions":  {
+                                                                 "items":  [
+                                                                               {
+                                                                                   "items":  [
+                                                                                                 "minecraft:sand"
+                                                                                             ],
+                                                                                   "count":  {
+                                                                                                 "min":  1,
+                                                                                                 "max":  64
+                                                                                             }
+                                                                               }
+                                                                           ]
+                                                             }
+                                          }
+                 },
+    "rewards":  {
+                    "experience":  6
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

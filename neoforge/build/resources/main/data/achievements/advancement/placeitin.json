@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:chiseled_bookshelf",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.placeitin.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.placeitin.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "placeitin_0":  {
+                                         "trigger":  "minecraft:inventory_changed",
+                                         "conditions":  {
+                                                            "items":  [
+                                                                          {
+                                                                              "items":  [
+                                                                                            "minecraft:chiseled_bookshelf"
+                                                                                        ],
+                                                                              "count":  {
+                                                                                            "min":  1,
+                                                                                            "max":  64
+                                                                                        }
+                                                                          }
+                                                                      ]
+                                                        }
+                                     }
+                 },
+    "rewards":  {
+                    "experience":  2
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

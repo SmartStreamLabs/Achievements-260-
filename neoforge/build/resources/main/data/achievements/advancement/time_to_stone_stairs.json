@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "background":  "minecraft:textures/block/stone.png",
+                    "icon":  {
+                                 "id":  "minecraft:stone_stairs",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.time_to_stone_stairs.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.time_to_stone_stairs.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "time_to_stone_stairs_0":  {
+                                                    "trigger":  "minecraft:inventory_changed",
+                                                    "conditions":  {
+                                                                       "items":  [
+                                                                                     {
+                                                                                         "items":  [
+                                                                                                       "minecraft:stone_stairs"
+                                                                                                   ],
+                                                                                         "count":  {
+                                                                                                       "min":  1,
+                                                                                                       "max":  64
+                                                                                                   }
+                                                                                     }
+                                                                                 ]
+                                                                   }
+                                                }
+                 },
+    "rewards":  {
+                    "experience":  5
+                }
+}

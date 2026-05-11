@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:warped_slab",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.for_the_slab_collection_8.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.for_the_slab_collection_8.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "for_the_slab_collection_8_0":  {
+                                                         "trigger":  "minecraft:inventory_changed",
+                                                         "conditions":  {
+                                                                            "items":  [
+                                                                                          {
+                                                                                              "items":  [
+                                                                                                            "minecraft:warped_slab"
+                                                                                                        ],
+                                                                                              "count":  {
+                                                                                                            "min":  1,
+                                                                                                            "max":  64
+                                                                                                        }
+                                                                                          }
+                                                                                      ]
+                                                                        }
+                                                     }
+                 },
+    "rewards":  {
+                    "experience":  8
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

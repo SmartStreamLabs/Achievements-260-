@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:oak_boat",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.boat_collection.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.boat_collection.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "boat_collection_0":  {
+                                               "trigger":  "minecraft:inventory_changed",
+                                               "conditions":  {
+                                                                  "items":  [
+                                                                                {
+                                                                                    "items":  [
+                                                                                                  "minecraft:oak_boat"
+                                                                                              ],
+                                                                                    "count":  {
+                                                                                                  "min":  1,
+                                                                                                  "max":  64
+                                                                                              }
+                                                                                }
+                                                                            ]
+                                                              }
+                                           }
+                 },
+    "rewards":  {
+                    "experience":  57
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

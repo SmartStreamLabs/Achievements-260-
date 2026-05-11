@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:ice",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.bling_bling.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.bling_bling.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "bling_bling_0":  {
+                                           "trigger":  "minecraft:inventory_changed",
+                                           "conditions":  {
+                                                              "items":  [
+                                                                            {
+                                                                                "items":  [
+                                                                                              "minecraft:ice"
+                                                                                          ],
+                                                                                "count":  {
+                                                                                              "min":  1,
+                                                                                              "max":  64
+                                                                                          }
+                                                                            }
+                                                                        ]
+                                                          }
+                                       }
+                 },
+    "rewards":  {
+                    "experience":  12
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:ender_chest",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.go_to_ender.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.go_to_ender.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "go_to_ender_0":  {
+                                           "trigger":  "minecraft:inventory_changed",
+                                           "conditions":  {
+                                                              "items":  [
+                                                                            {
+                                                                                "items":  [
+                                                                                              "minecraft:ender_chest"
+                                                                                          ],
+                                                                                "count":  {
+                                                                                              "min":  1,
+                                                                                              "max":  64
+                                                                                          }
+                                                                            }
+                                                                        ]
+                                                          }
+                                       }
+                 },
+    "rewards":  {
+                    "experience":  15
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

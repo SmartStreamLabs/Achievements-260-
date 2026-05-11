@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:chainmail_chestplate",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.chain_chain.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.chain_chain.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "chain_chain_0":  {
+                                           "trigger":  "minecraft:inventory_changed",
+                                           "conditions":  {
+                                                              "items":  [
+                                                                            {
+                                                                                "items":  [
+                                                                                              "minecraft:chainmail_chestplate"
+                                                                                          ],
+                                                                                "count":  {
+                                                                                              "min":  1,
+                                                                                              "max":  1
+                                                                                          }
+                                                                            }
+                                                                        ]
+                                                          }
+                                       }
+                 },
+    "rewards":  {
+                    "experience":  2
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

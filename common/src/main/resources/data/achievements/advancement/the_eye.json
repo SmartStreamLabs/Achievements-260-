@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:ender_eye",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.the_eye.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.the_eye.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "the_eye_0":  {
+                                       "trigger":  "minecraft:inventory_changed",
+                                       "conditions":  {
+                                                          "items":  [
+                                                                        {
+                                                                            "items":  [
+                                                                                          "minecraft:ender_eye"
+                                                                                      ],
+                                                                            "count":  {
+                                                                                          "min":  1,
+                                                                                          "max":  64
+                                                                                      }
+                                                                        }
+                                                                    ]
+                                                      }
+                                   }
+                 },
+    "rewards":  {
+                    "experience":  39
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

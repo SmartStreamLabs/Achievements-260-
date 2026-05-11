@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:blackstone",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.black_stone_collection.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.black_stone_collection.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "black_stone_collection_0":  {
+                                                      "trigger":  "minecraft:inventory_changed",
+                                                      "conditions":  {
+                                                                         "items":  [
+                                                                                       {
+                                                                                           "items":  [
+                                                                                                         "minecraft:blackstone"
+                                                                                                     ],
+                                                                                           "count":  {
+                                                                                                         "min":  1,
+                                                                                                         "max":  64
+                                                                                                     }
+                                                                                       }
+                                                                                   ]
+                                                                     }
+                                                  }
+                 },
+    "rewards":  {
+                    "experience":  8
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

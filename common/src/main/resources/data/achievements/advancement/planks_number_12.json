@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:bamboo_mosaic",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.planks_number_12.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.planks_number_12.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "planks_number_12_0":  {
+                                                "trigger":  "minecraft:inventory_changed",
+                                                "conditions":  {
+                                                                   "items":  [
+                                                                                 {
+                                                                                     "items":  [
+                                                                                                   "minecraft:bamboo_mosaic"
+                                                                                               ],
+                                                                                     "count":  {
+                                                                                                   "min":  1,
+                                                                                                   "max":  64
+                                                                                               }
+                                                                                 }
+                                                                             ]
+                                                               }
+                                            }
+                 },
+    "rewards":  {
+                    "experience":  13
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

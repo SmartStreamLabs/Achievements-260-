@@ -1,0 +1,56 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:campfire",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.chill_night.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.chill_night.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "chill_night_0":  {
+                                           "trigger":  "minecraft:inventory_changed",
+                                           "conditions":  {
+                                                              "items":  [
+                                                                            {
+                                                                                "items":  [
+                                                                                              "minecraft:campfire"
+                                                                                          ],
+                                                                                "count":  {
+                                                                                              "min":  1,
+                                                                                              "max":  64
+                                                                                          }
+                                                                            }
+                                                                        ]
+                                                          }
+                                       },
+                     "chill_night_1":  {
+                                           "trigger":  "minecraft:inventory_changed",
+                                           "conditions":  {
+                                                              "items":  [
+                                                                            {
+                                                                                "items":  [
+                                                                                              "minecraft:soul_campfire"
+                                                                                          ],
+                                                                                "count":  {
+                                                                                              "min":  1,
+                                                                                              "max":  64
+                                                                                          }
+                                                                            }
+                                                                        ]
+                                                          }
+                                       }
+                 },
+    "rewards":  {
+                    "experience":  6
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

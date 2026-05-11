@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:oak_stairs",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.rise_to_stairs.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.rise_to_stairs.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "rise_to_stairs_0":  {
+                                              "trigger":  "minecraft:inventory_changed",
+                                              "conditions":  {
+                                                                 "items":  [
+                                                                               {
+                                                                                   "items":  [
+                                                                                                 "minecraft:oak_stairs"
+                                                                                             ],
+                                                                                   "count":  {
+                                                                                                 "min":  1,
+                                                                                                 "max":  64
+                                                                                             }
+                                                                               }
+                                                                           ]
+                                                             }
+                                          }
+                 },
+    "rewards":  {
+                    "experience":  26
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

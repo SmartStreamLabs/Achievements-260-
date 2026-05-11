@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:apple",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.good_start.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.good_start.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "good_start_0":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "minecraft:apple"
+                                                                                         ],
+                                                                               "count":  {
+                                                                                             "min":  1,
+                                                                                             "max":  64
+                                                                                         }
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "rewards":  {
+                    "experience":  9
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

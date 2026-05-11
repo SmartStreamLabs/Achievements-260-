@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:jungle_log",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.wood_collection_4.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.wood_collection_4.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "wood_collection_4_0":  {
+                                                 "trigger":  "minecraft:inventory_changed",
+                                                 "conditions":  {
+                                                                    "items":  [
+                                                                                  {
+                                                                                      "items":  [
+                                                                                                    "minecraft:jungle_log"
+                                                                                                ],
+                                                                                      "count":  {
+                                                                                                    "min":  1,
+                                                                                                    "max":  64
+                                                                                                }
+                                                                                  }
+                                                                              ]
+                                                                }
+                                             }
+                 },
+    "rewards":  {
+                    "experience":  4
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

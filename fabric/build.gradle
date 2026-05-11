@@ -1,0 +1,57 @@
+plugins {
+    id 'fabric-loom'
+    id 'maven-publish'
+}
+
+base {
+    archivesName = "${mod_id}-fabric"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+sourceSets.main.resources.srcDir rootProject.file('common/src/main/resources')
+
+loom {
+    accessWidenerPath = null
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${rootProject.fabric_loader_version}"
+}
+
+tasks.withType(ProcessResources).configureEach {
+    def replaceProperties = [
+            minecraft_version: rootProject.minecraft_version,
+            mod_id           : rootProject.mod_id,
+            mod_name         : rootProject.mod_name,
+            mod_license      : rootProject.mod_license,
+            mod_version      : rootProject.mod_version,
+            mod_authors      : rootProject.mod_authors,
+            mod_description  : rootProject.mod_description,
+            fabric_loader_version: rootProject.fabric_loader_version
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['fabric.mod.json']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            from components.java
+        }
+    }
+    repositories {
+        maven {
+            url "file://${project.projectDir}/repo"
+        }
+    }
+}

@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:tuff",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.phuf_with_tuff.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.phuf_with_tuff.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "phuf_with_tuff_0":  {
+                                              "trigger":  "minecraft:inventory_changed",
+                                              "conditions":  {
+                                                                 "items":  [
+                                                                               {
+                                                                                   "items":  [
+                                                                                                 "minecraft:tuff"
+                                                                                             ],
+                                                                                   "count":  {
+                                                                                                 "min":  1,
+                                                                                                 "max":  64
+                                                                                             }
+                                                                               }
+                                                                           ]
+                                                             }
+                                          }
+                 },
+    "rewards":  {
+                    "experience":  7
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

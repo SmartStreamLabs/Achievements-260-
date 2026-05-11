@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:dark_oak_planks",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.planks_number_6.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.planks_number_6.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "planks_number_6_0":  {
+                                               "trigger":  "minecraft:inventory_changed",
+                                               "conditions":  {
+                                                                  "items":  [
+                                                                                {
+                                                                                    "items":  [
+                                                                                                  "minecraft:dark_oak_planks"
+                                                                                              ],
+                                                                                    "count":  {
+                                                                                                  "min":  1,
+                                                                                                  "max":  64
+                                                                                              }
+                                                                                }
+                                                                            ]
+                                                              }
+                                           }
+                 },
+    "rewards":  {
+                    "experience":  7
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

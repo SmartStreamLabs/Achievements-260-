@@ -1,0 +1,72 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:anvil",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.black_smith.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.black_smith.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "black_smith_0":  {
+                                           "trigger":  "minecraft:inventory_changed",
+                                           "conditions":  {
+                                                              "items":  [
+                                                                            {
+                                                                                "items":  [
+                                                                                              "minecraft:anvil"
+                                                                                          ],
+                                                                                "count":  {
+                                                                                              "min":  1,
+                                                                                              "max":  64
+                                                                                          }
+                                                                            }
+                                                                        ]
+                                                          }
+                                       },
+                     "black_smith_1":  {
+                                           "trigger":  "minecraft:inventory_changed",
+                                           "conditions":  {
+                                                              "items":  [
+                                                                            {
+                                                                                "items":  [
+                                                                                              "minecraft:chipped_anvil"
+                                                                                          ],
+                                                                                "count":  {
+                                                                                              "min":  1,
+                                                                                              "max":  64
+                                                                                          }
+                                                                            }
+                                                                        ]
+                                                          }
+                                       },
+                     "black_smith_2":  {
+                                           "trigger":  "minecraft:inventory_changed",
+                                           "conditions":  {
+                                                              "items":  [
+                                                                            {
+                                                                                "items":  [
+                                                                                              "minecraft:damaged_anvil"
+                                                                                          ],
+                                                                                "count":  {
+                                                                                              "min":  1,
+                                                                                              "max":  64
+                                                                                          }
+                                                                            }
+                                                                        ]
+                                                          }
+                                       }
+                 },
+    "rewards":  {
+                    "experience":  29
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

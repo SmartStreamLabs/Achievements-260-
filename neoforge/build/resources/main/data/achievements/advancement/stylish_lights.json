@@ -1,0 +1,56 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:lantern",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.stylish_lights.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.stylish_lights.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "stylish_lights_0":  {
+                                              "trigger":  "minecraft:inventory_changed",
+                                              "conditions":  {
+                                                                 "items":  [
+                                                                               {
+                                                                                   "items":  [
+                                                                                                 "minecraft:soul_lantern"
+                                                                                             ],
+                                                                                   "count":  {
+                                                                                                 "min":  1,
+                                                                                                 "max":  64
+                                                                                             }
+                                                                               }
+                                                                           ]
+                                                             }
+                                          },
+                     "stylish_lights_1":  {
+                                              "trigger":  "minecraft:inventory_changed",
+                                              "conditions":  {
+                                                                 "items":  [
+                                                                               {
+                                                                                   "items":  [
+                                                                                                 "minecraft:lantern"
+                                                                                             ],
+                                                                                   "count":  {
+                                                                                                 "min":  1,
+                                                                                                 "max":  64
+                                                                                             }
+                                                                               }
+                                                                           ]
+                                                             }
+                                          }
+                 },
+    "rewards":  {
+                    "experience":  8
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

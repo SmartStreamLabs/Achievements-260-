@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:cauldron",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.rainydaygetsyouwater.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.rainydaygetsyouwater.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "rainydaygetsyouwater_0":  {
+                                                    "trigger":  "minecraft:inventory_changed",
+                                                    "conditions":  {
+                                                                       "items":  [
+                                                                                     {
+                                                                                         "items":  [
+                                                                                                       "minecraft:cauldron"
+                                                                                                   ],
+                                                                                         "count":  {
+                                                                                                       "min":  1,
+                                                                                                       "max":  64
+                                                                                                   }
+                                                                                     }
+                                                                                 ]
+                                                                   }
+                                                }
+                 },
+    "rewards":  {
+                    "experience":  2
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

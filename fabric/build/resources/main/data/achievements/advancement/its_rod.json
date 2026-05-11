@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:end_rod",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.its_rod.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.its_rod.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "its_rod_0":  {
+                                       "trigger":  "minecraft:inventory_changed",
+                                       "conditions":  {
+                                                          "items":  [
+                                                                        {
+                                                                            "items":  [
+                                                                                          "minecraft:end_rod"
+                                                                                      ],
+                                                                            "count":  {
+                                                                                          "min":  1,
+                                                                                          "max":  64
+                                                                                      }
+                                                                        }
+                                                                    ]
+                                                      }
+                                   }
+                 },
+    "rewards":  {
+                    "experience":  13
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

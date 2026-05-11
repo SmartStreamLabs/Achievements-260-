@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:packed_mud",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.its_packed.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.its_packed.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "its_packed_0":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "minecraft:packed_mud"
+                                                                                         ],
+                                                                               "count":  {
+                                                                                             "min":  1,
+                                                                                             "max":  64
+                                                                                         }
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "rewards":  {
+                    "experience":  10
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

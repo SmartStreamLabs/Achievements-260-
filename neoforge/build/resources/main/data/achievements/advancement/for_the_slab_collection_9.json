@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:mangrove_slab",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.for_the_slab_collection_9.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.for_the_slab_collection_9.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "for_the_slab_collection_9_0":  {
+                                                         "trigger":  "minecraft:inventory_changed",
+                                                         "conditions":  {
+                                                                            "items":  [
+                                                                                          {
+                                                                                              "items":  [
+                                                                                                            "minecraft:mangrove_slab"
+                                                                                                        ],
+                                                                                              "count":  {
+                                                                                                            "min":  1,
+                                                                                                            "max":  64
+                                                                                                        }
+                                                                                          }
+                                                                                      ]
+                                                                        }
+                                                     }
+                 },
+    "rewards":  {
+                    "experience":  9
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

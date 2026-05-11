@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:white_banner",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.banner_collection_1.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.banner_collection_1.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "banner_collection_1_0":  {
+                                                   "trigger":  "minecraft:inventory_changed",
+                                                   "conditions":  {
+                                                                      "items":  [
+                                                                                    {
+                                                                                        "items":  [
+                                                                                                      "minecraft:white_banner"
+                                                                                                  ],
+                                                                                        "count":  {
+                                                                                                      "min":  1,
+                                                                                                      "max":  64
+                                                                                                  }
+                                                                                    }
+                                                                                ]
+                                                                  }
+                                               }
+                 },
+    "rewards":  {
+                    "experience":  91
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:dried_kelp_block",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.driend_and_kepl.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.driend_and_kepl.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "driend_and_kepl_0":  {
+                                               "trigger":  "minecraft:inventory_changed",
+                                               "conditions":  {
+                                                                  "items":  [
+                                                                                {
+                                                                                    "items":  [
+                                                                                                  "minecraft:dried_kelp_block"
+                                                                                              ],
+                                                                                    "count":  {
+                                                                                                  "min":  1,
+                                                                                                  "max":  64
+                                                                                              }
+                                                                                }
+                                                                            ]
+                                                              }
+                                           }
+                 },
+    "rewards":  {
+                    "experience":  23
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

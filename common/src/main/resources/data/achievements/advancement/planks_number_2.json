@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:spruce_planks",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.planks_number_2.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.planks_number_2.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "planks_number_2_0":  {
+                                               "trigger":  "minecraft:inventory_changed",
+                                               "conditions":  {
+                                                                  "items":  [
+                                                                                {
+                                                                                    "items":  [
+                                                                                                  "minecraft:spruce_planks"
+                                                                                              ],
+                                                                                    "count":  {
+                                                                                                  "min":  1,
+                                                                                                  "max":  64
+                                                                                              }
+                                                                                }
+                                                                            ]
+                                                              }
+                                           }
+                 },
+    "rewards":  {
+                    "experience":  3
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

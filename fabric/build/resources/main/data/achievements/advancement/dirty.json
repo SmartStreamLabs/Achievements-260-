@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:dirt",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.dirty.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.dirty.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "dirty_0":  {
+                                     "trigger":  "minecraft:inventory_changed",
+                                     "conditions":  {
+                                                        "items":  [
+                                                                      {
+                                                                          "items":  [
+                                                                                        "minecraft:dirt"
+                                                                                    ],
+                                                                          "count":  {
+                                                                                        "min":  1,
+                                                                                        "max":  64
+                                                                                    }
+                                                                      }
+                                                                  ]
+                                                    }
+                                 }
+                 },
+    "rewards":  {
+                    "experience":  5
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

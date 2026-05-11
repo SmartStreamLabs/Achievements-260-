@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "min_format": 34,
+    "max_format": 48,
+    "supported_formats": [
+      34,
+      48
+    ],
+    "description": "This Minecraft mod adds a lot of new Minecraft achievements to your server / single player server."
+  }
+}

@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:sticky_piston",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.sticky_to_piston.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.sticky_to_piston.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "sticky_to_piston_0":  {
+                                                "trigger":  "minecraft:inventory_changed",
+                                                "conditions":  {
+                                                                   "items":  [
+                                                                                 {
+                                                                                     "items":  [
+                                                                                                   "minecraft:sticky_piston"
+                                                                                               ],
+                                                                                     "count":  {
+                                                                                                   "min":  1,
+                                                                                                   "max":  64
+                                                                                               }
+                                                                                 }
+                                                                             ]
+                                                               }
+                                            }
+                 },
+    "rewards":  {
+                    "experience":  15
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

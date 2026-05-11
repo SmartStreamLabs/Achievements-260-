@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:crafting_table",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.lets_get_crafty.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.lets_get_crafty.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "lets_get_crafty_0":  {
+                                               "trigger":  "minecraft:inventory_changed",
+                                               "conditions":  {
+                                                                  "items":  [
+                                                                                {
+                                                                                    "items":  [
+                                                                                                  "minecraft:crafting_table"
+                                                                                              ],
+                                                                                    "count":  {
+                                                                                                  "min":  1,
+                                                                                                  "max":  64
+                                                                                              }
+                                                                                }
+                                                                            ]
+                                                              }
+                                           }
+                 },
+    "rewards":  {
+                    "experience":  6
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

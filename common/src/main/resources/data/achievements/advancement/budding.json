@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:budding_amethyst",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.budding.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.budding.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "budding_0":  {
+                                       "trigger":  "minecraft:inventory_changed",
+                                       "conditions":  {
+                                                          "items":  [
+                                                                        {
+                                                                            "items":  [
+                                                                                          "minecraft:budding_amethyst"
+                                                                                      ],
+                                                                            "count":  {
+                                                                                          "min":  1,
+                                                                                          "max":  64
+                                                                                      }
+                                                                        }
+                                                                    ]
+                                                      }
+                                   }
+                 },
+    "rewards":  {
+                    "experience":  16
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

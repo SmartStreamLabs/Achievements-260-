@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:oak_sign",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.master_collection.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.master_collection.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "master_collection_0":  {
+                                                 "trigger":  "minecraft:inventory_changed",
+                                                 "conditions":  {
+                                                                    "items":  [
+                                                                                  {
+                                                                                      "items":  [
+                                                                                                    "minecraft:oak_sign"
+                                                                                                ],
+                                                                                      "count":  {
+                                                                                                    "min":  1,
+                                                                                                    "max":  64
+                                                                                                }
+                                                                                  }
+                                                                              ]
+                                                                }
+                                             }
+                 },
+    "rewards":  {
+                    "experience":  200
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

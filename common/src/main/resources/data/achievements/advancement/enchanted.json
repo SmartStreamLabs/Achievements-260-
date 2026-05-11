@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:enchanted_golden_apple",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.enchanted.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.enchanted.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "enchanted_0":  {
+                                         "trigger":  "minecraft:inventory_changed",
+                                         "conditions":  {
+                                                            "items":  [
+                                                                          {
+                                                                              "items":  [
+                                                                                            "minecraft:enchanted_golden_apple"
+                                                                                        ],
+                                                                              "count":  {
+                                                                                            "min":  1,
+                                                                                            "max":  64
+                                                                                        }
+                                                                          }
+                                                                      ]
+                                                        }
+                                     }
+                 },
+    "rewards":  {
+                    "experience":  41
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

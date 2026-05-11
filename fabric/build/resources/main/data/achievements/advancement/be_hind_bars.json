@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:iron_bars",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.be_hind_bars.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.be_hind_bars.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "be_hind_bars_0":  {
+                                            "trigger":  "minecraft:inventory_changed",
+                                            "conditions":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "items":  [
+                                                                                               "minecraft:iron_bars"
+                                                                                           ],
+                                                                                 "count":  {
+                                                                                               "min":  1,
+                                                                                               "max":  64
+                                                                                           }
+                                                                             }
+                                                                         ]
+                                                           }
+                                        }
+                 },
+    "rewards":  {
+                    "experience":  25
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

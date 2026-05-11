@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:crimson_nylium",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.red_time.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.red_time.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "red_time_0":  {
+                                        "trigger":  "minecraft:inventory_changed",
+                                        "conditions":  {
+                                                           "items":  [
+                                                                         {
+                                                                             "items":  [
+                                                                                           "minecraft:crimson_nylium"
+                                                                                       ],
+                                                                             "count":  {
+                                                                                           "min":  1,
+                                                                                           "max":  64
+                                                                                       }
+                                                                         }
+                                                                     ]
+                                                       }
+                                    }
+                 },
+    "rewards":  {
+                    "experience":  21
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

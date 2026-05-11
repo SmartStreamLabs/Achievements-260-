@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:netherite_chestplate",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.nether_chestplate.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.nether_chestplate.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "nether_chestplate_0":  {
+                                                 "trigger":  "minecraft:inventory_changed",
+                                                 "conditions":  {
+                                                                    "items":  [
+                                                                                  {
+                                                                                      "items":  [
+                                                                                                    "minecraft:netherite_chestplate"
+                                                                                                ],
+                                                                                      "count":  {
+                                                                                                    "min":  1,
+                                                                                                    "max":  1
+                                                                                                }
+                                                                                  }
+                                                                              ]
+                                                                }
+                                             }
+                 },
+    "rewards":  {
+                    "experience":  10
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

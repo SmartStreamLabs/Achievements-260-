@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:composter",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.recycle_nature.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.recycle_nature.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "recycle_nature_0":  {
+                                              "trigger":  "minecraft:inventory_changed",
+                                              "conditions":  {
+                                                                 "items":  [
+                                                                               {
+                                                                                   "items":  [
+                                                                                                 "minecraft:composter"
+                                                                                             ],
+                                                                                   "count":  {
+                                                                                                 "min":  1,
+                                                                                                 "max":  64
+                                                                                             }
+                                                                               }
+                                                                           ]
+                                                             }
+                                          }
+                 },
+    "rewards":  {
+                    "experience":  2
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

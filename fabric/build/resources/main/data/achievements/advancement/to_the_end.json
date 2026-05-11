@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:end_stone",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.to_the_end.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.to_the_end.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "to_the_end_0":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "minecraft:end_stone"
+                                                                                         ],
+                                                                               "count":  {
+                                                                                             "min":  1,
+                                                                                             "max":  64
+                                                                                         }
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "rewards":  {
+                    "experience":  31
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

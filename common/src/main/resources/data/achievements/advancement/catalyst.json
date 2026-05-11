@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:sculk_catalyst",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.catalyst.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.catalyst.descr"
+                                    },
+                    "frame":  "challenge",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "catalyst_0":  {
+                                        "trigger":  "minecraft:inventory_changed",
+                                        "conditions":  {
+                                                           "items":  [
+                                                                         {
+                                                                             "items":  [
+                                                                                           "minecraft:sculk_catalyst"
+                                                                                       ],
+                                                                             "count":  {
+                                                                                           "min":  1,
+                                                                                           "max":  64
+                                                                                       }
+                                                                         }
+                                                                     ]
+                                                       }
+                                    }
+                 },
+    "rewards":  {
+                    "experience":  80
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}

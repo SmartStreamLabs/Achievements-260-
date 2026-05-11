@@ -1,0 +1,17 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.141' apply false
+    id 'fabric-loom' version '1.15.5' apply false
+}
+
+subprojects {
+    group = rootProject.mod_group_id
+    version = rootProject.mod_version
+
+    repositories {
+        mavenCentral()
+        maven {
+            name = 'Fabric'
+            url = 'https://maven.fabricmc.net/'
+        }
+    }
+}

@@ -1,0 +1,40 @@
+﻿{
+    "display":  {
+                    "icon":  {
+                                 "id":  "minecraft:cherry_wood",
+                                 "count":  1
+                             },
+                    "title":  {
+                                  "translate":  "advancements.wood_to_collect_10.title"
+                              },
+                    "description":  {
+                                        "translate":  "advancements.wood_to_collect_10.descr"
+                                    },
+                    "frame":  "task",
+                    "show_toast":  true,
+                    "announce_to_chat":  true,
+                    "hidden":  false
+                },
+    "criteria":  {
+                     "wood_to_collect_10_0":  {
+                                                  "trigger":  "minecraft:inventory_changed",
+                                                  "conditions":  {
+                                                                     "items":  [
+                                                                                   {
+                                                                                       "items":  [
+                                                                                                     "minecraft:cherry_wood"
+                                                                                                 ],
+                                                                                       "count":  {
+                                                                                                     "min":  1,
+                                                                                                     "max":  64
+                                                                                                 }
+                                                                                   }
+                                                                               ]
+                                                                 }
+                                              }
+                 },
+    "rewards":  {
+                    "experience":  10
+                },
+    "parent":  "achievements:time_to_stone_stairs"
+}
